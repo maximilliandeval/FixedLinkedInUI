@@ -9,7 +9,7 @@ const removeAsideElement = () => {
   if (isMessagingPage()) {
     const messageFormFooter = document.querySelector('footer.msg-form__footer.flex-shrink-zero.pb7');
     if (messageFormFooter) {
-      messageFormFooter.style.setProperty('padding-bottom','0', 'important');
+      //messageFormFooter.style.setProperty('padding-bottom','0', 'important');
 
       const timestamp = new Date().toLocaleTimeString();
       //console.log(`messageFormFooter padding shrunk successfully on the messaging page at ${timestamp}.`);
